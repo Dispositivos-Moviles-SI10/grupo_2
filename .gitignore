@@ -39,3 +39,8 @@ debug_page.png
 node_modules/
 dist/
 .expo/
+backend/venv/
+venv/
+node_modules/
+.expo/
+.env
