@@ -73,10 +73,10 @@ flowchart LR
 
 Desarrollado en la **Universidad Central del Ecuador (UCE)** — **Facultad de Ingeniería y Ciencias Aplicadas (FICA)**, carrera de Sistemas de Información (Grupo 2 — Dispositivos Móviles).
 
-* **Xavier Monteros** (`@XeroSWM`) — Desarrollo Full-Stack (Web, Mobile, Backend y Arquitectura)
-* **Dereck Amacoria** — Desarrollo y Documentación
-* **Cristian Araujo** — Desarrollo y Pruebas
-* **Ariel Guerrón** — Desarrollo y Análisis
+* **Xavier Monteros** 
+* **Dereck Amacoria** 
+* **Cristian Araujo** 
+* **Ariel Guerrón** 
 
 ---
 
