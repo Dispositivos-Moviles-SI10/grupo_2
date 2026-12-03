@@ -15,6 +15,8 @@
 
 Proyecto académico · Universidad Central del Ecuador (UCE) · FICA
 
+Repositorio Original: https://github.com/XeroSWM/VerifAI-Grupo2.git 
+
 [Demo web](https://vocal-naiad-d26a24.netlify.app/) · [Prototipo en Figma](https://www.figma.com/design/Dsw33LMM9VgIUnBDyn5KnZ/Untitled?node-id=0-1&t=4OPVBBl5ebxaW8dP-1)
 
 </div>
